@@ -1,0 +1,195 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+
+    <meta
+      name="viewport"
+      content="width=device-width, initial-
+scale=1.0"
+    />
+
+    <title>Sistema de Monitoreo - Yacimientos de Litio Bolivianos</title>
+    <link rel="stylesheet" href="estilos-litio.css" />
+  </head>
+  <body>
+    <div class="contenedor-aplicacion">
+      <!-- Barra Superior de Navegación Operativa -->
+      <header class="encabezado-principal">
+        <div class="bloque-marca">
+          <span class="insignia-estado">Operativo</span>
+          <h1 class="titulo-planta">
+            YLB - Planta Industrial Carbonato de Litio
+          </h1>
+        </div>
+        <nav class="navegacion-usuario">
+          <ul class="lista-usuario">
+            <li class="item-usuario">
+              <span class="etiqueta-rol">Operador:</span>
+              <strong class="nombre-usuario">Ing. C. Mamani</strong>
+            </li>
+            <li class="item-usuario">
+              <span class="etiqueta-turno">Turno:</span>
+              <mark class="turno-activo">Mañana (06:00 - 14:00)</mark>
+            </li>
+          </ul>
+        </nav>
+      </header>
+      <div class="cuerpo-interfaz">
+        <!-- Menú Lateral Fijo de Secciones -->
+        <aside class="panel-navegacion-lateral">
+          <nav class="menu-modulo">
+            <h2 class="subtitulo-menu">Módulos de Planta</h2>
+            <ul class="lista-modulos">
+              <li>
+                <a href="#" class="enlace-modulo activo"
+                  >Monitoreo de Extracción</a
+                >
+              </li>
+              <li>
+                <a href="#" class="enlace-modulo">Piscinas de Evaporación</a>
+              </li>
+              <li>
+                <a href="#" class="enlace-modulo">Control de Despachos</a>
+              </li>
+              <li>
+                <a href="#" class="enlace-modulo">Mantenimiento Técnico</a>
+              </li>
+              <li>
+                <a href="#" class="enlace-modulo">Bitácora de Frontera</a>
+              </li>
+            </ul>
+          </nav>
+          <div class="bloque-soporte">
+            <p class="texto-soporte">Soporte Técnico Red Central</p>
+
+            <a href="mailto:soporte@ylb.gob.bo" class="enlace- soporte"
+              >soporte@ylb.gob.bo</a
+            >
+          </div>
+        </aside>
+        <!-- Área de Contenido Principal -->
+        <main class="bloque-contenido-principal">
+          <section class="seccion-kpi">
+            <header class="cabecera-seccion">
+              <h2>Indicadores de Producción Diaria</h2>
+              <p>
+                Datos sincronizados en tiempo real con la planta de
+                cristalización del Salar de Uyuni.
+              </p>
+            </header>
+            <div class="contenedor-tarjetas-kpi">
+              <article class="tarjeta-kpi">
+                <span class="subtitulo-kpi">Lote en Producción</span>
+                <p class="valor-kpi">LIT-2026-08</p>
+                <footer class="pie-kpi positivo">Grado Batería 99.5%</footer>
+              </article>
+              <article class="tarjeta-kpi">
+                <span class="subtitulo-kpi">Tonelaje Procesado</span>
+                <p class="valor-kpi">
+                  145.8
+                  <abbr
+                    title="Toneladas
+Métricas"
+                    >MT</abbr
+                  >
+                </p>
+                <footer class="pie-kpi neutro">Meta Diaria: 150 MT</footer>
+              </article>
+              <article class="tarjeta-kpi alerta-borde">
+                <span class="subtitulo-kpi">Camiones en Espera</span>
+                <p class="valor-kpi">12 Unidades</p>
+                <footer class="pie-kpi critico">
+                  Ruta Oruro - Tambo Quemado
+                </footer>
+              </article>
+              <article class="tarjeta-kpi">
+                <span class="subtitulo-kpi">Estatus Aduanero</span>
+                <p class="valor-kpi">Habilitado</p>
+                <footer class="pie-kpi positivo">Paso Fronterizo Pisiga</footer>
+              </article>
+            </div>
+          </section>
+          <!-- Formulario Técnico de Registro -->
+
+          <section class="seccion-formulario">
+            <header class="cabecera-seccion">
+              <h2>Registro de Salida de Cisternas / Camiones</h2>
+            </header>
+            <form class="formulario-despacho" action="#" method="post">
+              <fieldset class="grupo-campos">
+                <legend class="titulo-grupo">
+                  Datos de la Carga y Conductor
+                </legend>
+                <div class="fila-campos">
+                  <div class="campo-individual">
+                    <label for="txt-placa">Placa del Vehículo:</label>
+                    <input
+                      type="text"
+                      id="txt-placa"
+                      name="placa"
+                      placeholder="Ej. 4829-XLC"
+                      required
+                    />
+                  </div>
+                  <div class="campo-individual">
+                    <label for="txt-chofer">Nombre del Conductor:</label>
+                    <input
+                      type="text"
+                      id="txt-chofer"
+                      name="chofer"
+                      placeholder="Nombre completo"
+                      required
+                    />
+                  </div>
+                </div>
+                <div class="fila-campos">
+                  <div class="campo-individual">
+                    <label for="select-destino"
+                      >Puerto / Destino Exportación:</label
+                    >
+                    <select id="select-destino" name="destino">
+                      <option value="arica">Puerto de Arica (Chile)</option>
+                      <option value="iquique">Puerto de Iquique (Chile)</option>
+                      <option value="mejillones">
+                        Puerto Mejillones (Chile)
+                      </option>
+                    </select>
+                  </div>
+                  <div class="campo-individual">
+                    <label for="txt-peso">Peso Neto Carga (Kg):</label>
+                    <input
+                      type="number"
+                      id="txt-peso"
+                      name="peso"
+                      placeholder="28000"
+                      required
+                    />
+                  </div>
+                </div>
+              </fieldset>
+              <div class="acciones-formulario">
+                <button type="submit" class="boton-accion primario">
+                  Emitir Hoja de Ruta
+                </button>
+                <button type="reset" class="boton-accion secundario">
+                  Limpiar Formulario
+                </button>
+              </div>
+            </form>
+          </section>
+        </main>
+      </div>
+      <!-- Pie de Página Global -->
+      <footer class="pie-global-aplicacion">
+        <p>
+          &copy; 2026 Yacimientos de Litio Bolivianos - Estado Plurinacional de
+          Bolivia
+        </p>
+        <address class="contacto-oficina">
+          Oficina Operativa: Av. 6 de Octubre, Oruro, Bolivia
+        </address>
+      </footer>
+    </div>
+  </body>
+</html>

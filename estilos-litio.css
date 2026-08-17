@@ -1,0 +1,219 @@
+*{
+    border: 0;
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: 'sedan','Segoe UI', Tahoma, Geneva, Verdana, sans-serif sans-serif;
+    background-color: #f5f5f5;
+    color: #1e293b;
+    padding: 30px;
+}
+.contenedor-aplicacion{
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+.encabezado-principal{
+display: flex;
+justify-content: space-between;
+align-items: center;
+background-color: #0f172a;
+color: #ffffff;
+padding:  15px 20px;
+}
+.bloque-marca{
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}   
+.insignia-estado{
+    background-color: #16a34a;
+    color: #ffffff;
+    font-size: 0,75rem;
+    padding: 5px 10px;
+    border-radius: 5px;
+    text-transform: uppercase;
+    font-weight: bold;
+}
+.titulo-planta{
+    font-size: 1.2rem;
+    color: #38bdf8;
+
+}
+.lista-usuario{
+    display: flex;
+    list-style: none;
+    gap: 20px;
+}
+.item-usuario{
+   font-size: 0.9rem;
+}
+.turno-activo{
+    background-color: #0284c7;
+    color: #ffffff;
+    padding: 2px 6px;
+border-radius: 6px;
+}
+.cuerpo-interfaz{
+    display: flex;
+    flex: 1;
+}
+.panel-navegacion-lateral{
+    flex: 0 0 280px;
+    background-color: #1e293b;
+    color: #ffffff;
+    padding: 25px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+.subtitulo-menu{
+    font-size: 0.9rem;
+    text-transform: uppercase;
+    color: #94a3b8;
+    margin-bottom: 15px;
+}
+.lista-modulos{
+    list-style: none;
+}
+.enlace-modulo{
+    display: block;
+    border-radius: 6px;
+    border-radius: 6px;
+padding: 10px 10px;
+    gap: 10px;
+    color: #cbd5e1;
+    text-decoration: none;
+font-size: 0.9rem;
+    margin-bottom: 6px;
+}
+.enlace-modulo.activo,enlace-modulo.activo:hover{
+    background-color: #0284c7;
+    color: #ffffff;
+}
+.bloque-soporte{
+    border-top: 1px solid #334155;
+    padding-top: 15px;
+    font-size: 0.8rem;
+}
+.enlace-soporte{
+    color: #94a3b8;
+    text-decoration: none;
+}
+.bloque-contenido-principal{
+    flex: 1;
+    padding: 30px;
+    background-color: #f8f5fc;
+}
+.cabecera-seccion{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+    border-bottom: 2px solid #cbd5e1;
+    padding-bottom: 10px;
+}
+.contenedor-tajetas-kpi{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    margin-bottom: 35px;
+}
+.tarjeta-kpi{
+    flex: 1 1 220px;
+background-color: #ffffff;
+border: 1px solid #e2e8f0;
+border-radius: 8px;
+padding: 20px;
+box-shadow: 0 1px 3px rgba(0, 0, 0,0.5);
+}
+.tarjeta-kpi.alerta-borde{
+    border-left: 4px solid #dc2626;
+}
+.subtitulo-kpi{
+    font-size: 0.8rem;
+    color: #64748b;
+    font-weight: bold;
+    text-transform: uppercase;
+}
+.valor-kpi{
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: #1e293b;
+    margin: 10px 0;
+}
+.pie-kpi{
+    font-size: 0.8rem;
+    font-weight: bold;
+}
+.pie-kpi.positivo{
+    color: #16a34a;
+}
+.pie-kpi.neutro{
+    color: #0284c7;
+}
+.pie-kpi.critico{
+    color: #dc2626;
+}
+.formulario-despacho{
+    background: #f5f5f5;
+    padding: 20px;
+    border-radius: 8px;
+    border: 1px solid #e2e8f0;
+}
+.grupo-caampos{
+   border: 1px solid #e2e8f0;
+   border: radius 6px ;
+   padding: 20px;
+}
+.titulo-grupo{
+    font-weight: bold;
+    color: #0284c7;
+    padding: 0 8;
+}
+.fila-campos{
+    display: flex;
+    gap: 20;
+    margin-top: 15;
+}
+.czmpo-individual{
+    flex: 1;
+    display: flex;
+    flex-direction: column; 
+}
+.campo-individual lavel{
+font-size: 0,85rem;
+font-weight: bold;
+margin-bottom: 5px;
+}
+.campo-individual input,
+.campo-individual select{
+    padding: 10px;
+    border: 1px solid #cbd5e1;
+    border-radius: 5px;
+}
+.acciones-formulario{
+    margin-top: 20px;
+    display: flex;
+    gap: 15px;
+}
+.boton-accion{
+    padding: 10px 20;
+    border: none;
+    border-radius:4px;
+font-weight: bold;
+cursor: pointer;
+}
+.boton-accion.primario{background-color: #0284c7; color:#ffffff;}
+.boton-accion.secundario{background-color: #e2e8f0; color:#475569;}
+.pie-global-aplicacion{
+    background-color: #64748b;
+    color: #94a3b8;
+    padding: 15px 30px;
+    font-size: 0.8rem;
+    text-align: center;
+
+}
